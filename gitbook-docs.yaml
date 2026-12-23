@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS xSitemap Tutorial
+  structure:
+    - type: space
+      key: space-xsitemap-tutorial
+      title: XOOPS xSitemap Tutorial
+      path: xsitemap-tutorial
+      default: true
+      content:
+        directory: ./
